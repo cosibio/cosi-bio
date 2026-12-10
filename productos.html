@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Catálogo de productos COSIBIO para roedores, insectos y jardinería. Consulta para qué sirve cada uno y descarga su ficha técnica.">
+<meta name="theme-color" content="#0A2A4A">
+<title>Productos | COSIBIO</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="marca" href="index.html"><img src="img/cosibio-logotipo.png" alt="">COSIBIO</a>
+    <ul class="links">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="productos.html" aria-current="page">Productos</a></li>
+      <li><a href="nosotros.html">Nosotros</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+    </ul>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="cabecera">
+    <img src="img/linea-de-control.png" alt="" width="1300" height="493">
+    <p class="miga"><a href="index.html">Inicio</a> / Productos</p>
+    <h1>Linea de Control</h1>
+    <p class="intro">Elige una categoría o busca por nombre. Abre cada producto para ver para qué sirve y cómo se usa.</p>
+    <ul class="insignias">
+      <li>📄 Fichas técnicas descargables</li>
+      <li>💬 Cotiza por WhatsApp</li>
+    </ul>
+  </div>
+
+  <div class="herramientas">
+    <div class="chips" id="chips">
+      <button class="chip" data-cat="todos" aria-pressed="true"><span aria-hidden="true"></span>Todos</button>
+      <button class="chip" data-cat="roedores" aria-pressed="false"><span aria-hidden="true">🐭</span>Roedores</button>
+      <button class="chip" data-cat="insectos" aria-pressed="false"><span aria-hidden="true">🪳</span>Insectos</button>
+      <button class="chip" data-cat="jardineria" aria-pressed="false"><span aria-hidden="true">🌱</span>Jardinería</button>
+    </div>
+    <input class="buscar" id="buscar" type="search" placeholder="Buscar producto" aria-label="Buscar producto">
+  </div>
+  <p class="conteo" id="conteo" aria-live="polite"></p>
+  <div class="rejilla" id="rejilla"></div>
+</main>
+
+<dialog id="detalle" aria-labelledby="dNombre">
+  <button class="cerrar" id="cerrar" aria-label="Cerrar">&times;</button>
+  <div class="det">
+    <div class="foto"><img id="dImg" alt=""></div>
+    <div>
+      <h3 id="dNombre"></h3>
+      <p id="dCat"></p>
+      <h4>Para qué sirve</h4><p id="dUso"></p>
+      <h4>Cómo se usa</h4><p id="dComo"></p>
+      <p class="precio" id="dPrecio" style="margin:14px 0"></p>
+      <div class="botones acciones">
+        <a class="btn" id="dFicha" download>Descargar ficha técnica</a>
+        <a class="btn btn-borde" id="dWa" target="_blank" rel="noopener">Cotizar por WhatsApp</a>
+      </div>
+      <p class="aviso">Lee siempre la etiqueta y la ficha técnica antes de aplicar.</p>
+    </div>
+  </div>
+</dialog>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="anio"></span> COSIBIO. Todos los derechos reservados.</span>
+  </div>
+</footer>
+<a class="wa" href="https://wa.me/525624309805" target="_blank" rel="noopener">WhatsApp</a>
+<script src="js/productos.js"></script>
+</body>
+</html>

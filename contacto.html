@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Contacta a COSIBIO por WhatsApp, teléfono o correo. Cuéntanos qué plaga tienes y te orientamos con el producto adecuado.">
+<meta name="theme-color" content="#0A2A4A">
+<title>Contacto | COSIBIO</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/contacto.css">
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="marca" href="index.html"><img src="img/logotipo-cosibio.png" alt="">COSIBIO</a>
+    <ul class="links">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="productos.html">Productos</a></li>
+      <li><a href="nosotros.html">Nosotros</a></li>
+      <li><a href="contacto.html" aria-current="page">Contacto</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="ct-hero">
+    <div class="wrap">
+      <h1>Contáctanos</h1>
+      <p class="ct-sub">Cuéntanos qué plaga tienes y dónde. Te orientamos con el producto adecuado.</p>
+    </div>
+  </section>
+
+  <section class="ct-cuerpo">
+    <div class="wrap ct-grid">
+
+      <!-- Canales directos -->
+      <div class="ct-canales">
+        <h2 class="sr-only">Canales de contacto</h2>
+
+        <article class="ct-canal ct-canal--wa">
+          <span class="ct-icono" aria-hidden="true">💬</span>
+          <div class="ct-dato">
+            <strong>WhatsApp</strong>
+            <span>52 56 2430 9805</span>
+            <small>La forma más rápida de recibir respuesta.</small>
+          </div>
+          <a class="btn btn-sm" href="https://wa.me/525624309805" target="_blank" rel="noopener">Escribir</a>
+        </article>
+
+        <article class="ct-canal">
+          <span class="ct-icono" aria-hidden="true">📞</span>
+          <div class="ct-dato">
+            <strong>Teléfono</strong>
+            <span>+52 55 63 04 66 06</span>
+          </div>
+          <div class="ct-acciones">
+            <a class="ct-link" href="tel:+525563046606">Llamar</a>
+            <button class="ct-copiar" type="button" data-copiar="+52 55 63 04 66 06">Copiar</button>
+          </div>
+        </article>
+
+        <article class="ct-canal">
+          <span class="ct-icono" aria-hidden="true">✉️</span>
+          <div class="ct-dato">
+            <strong>Correo</strong>
+            <span>imartinez@cosi-bio.com.mx</span>
+          </div>
+          <div class="ct-acciones">
+            <a class="ct-link" href="mailto:imartinez@cosi-bio.com.mx">Escribir</a>
+            <button class="ct-copiar" type="button" data-copiar="imartinez@cosi-bio.com.mx">Copiar</button>
+          </div>
+        </article>
+      </div>
+
+      <!-- Formulario: arma el mensaje y lo envía por WhatsApp o correo -->
+      <form class="ct-form" id="ctForm" novalidate>
+        <h2>Cuéntanos qué necesitas</h2>
+
+        <label class="ct-campo">
+          <span>Tu nombre</span>
+          <input type="text" name="nombre" autocomplete="name" required placeholder="Ej. María López">
+        </label>
+
+        <fieldset class="ct-campo">
+          <legend>¿Dónde está el problema?</legend>
+          <div class="ct-ops">
+            <label class="ct-op"><input type="radio" name="espacio" value="hogar" checked><span>🏠 Hogar</span></label>
+            <label class="ct-op"><input type="radio" name="espacio" value="negocio"><span>🏢 Negocio</span></label>
+            <label class="ct-op"><input type="radio" name="espacio" value="jardín"><span>🌿 Jardín</span></label>
+          </div>
+        </fieldset>
+
+        <label class="ct-campo">
+          <span>¿Qué plaga tienes?</span>
+          <select name="plaga">
+            <option value="">Elige una opción</option>
+            <option>Roedores</option>
+            <option>Cucarachas</option>
+            <option>Mosquitos</option>
+            <option>Moscas</option>
+            <option>Hormigas</option>
+            <option>Alacranes</option>
+            <option>Plagas de jardín</option>
+            <option value="plaga sin identificar">No estoy seguro</option>
+          </select>
+        </label>
+
+        <label class="ct-campo">
+          <span>Mensaje</span>
+          <textarea name="mensaje" rows="4" required placeholder="Cuéntanos brevemente la situación o el producto que te interesa"></textarea>
+        </label>
+
+        <p class="ct-error" id="ctError" role="alert" hidden>Escribe tu nombre y un breve mensaje para continuar.</p>
+
+        <div class="ct-botones">
+          <button class="btn" type="submit">Enviar por WhatsApp</button>
+          <button class="btn btn-borde" type="button" id="ctCorreo">Enviar por correo</button>
+        </div>
+        <p class="ct-nota">Al enviar se abrirá WhatsApp o tu correo con el mensaje ya redactado. No guardamos tus datos en esta página.</p>
+      </form>
+    </div>
+  </section>
+
+  <section class="ct-pasos">
+    <div class="wrap">
+      <ol class="ct-linea">
+        <li><span>1</span><strong>Cuéntanos</strong><small>Nosotros te asesoramos.</small></li>
+        <li><span>2</span><strong>Te orientamos</strong><small>Te recomendamos el producto más adecuado.</small></li>
+        <li><span>3</span><strong>Recibe tu producto</strong><small>Dile adiós a las plagas.</small></li>
+      </ol>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="anio"></span> COSIBIO. Todos los derechos reservados.</span>
+    <span>Aviso de privacidad · Términos y condiciones</span>
+  </div>
+</footer>
+<a class="wa" href="https://wa.me/525624309805" target="_blank" rel="noopener">WhatsApp</a>
+<script src="js/contacto.js"></script>
+</body>
+</html>

@@ -1,0 +1,68 @@
+/* ===== Nosotros: radar de protección =====
+   Guárdalo como css/nosotros.css (lo enlaza nosotros.html). */
+.nos{position:relative;overflow:hidden;padding:80px 0;color:#F4F8FA;background:radial-gradient(circle at 82% 30%,rgba(20,184,196,.14),transparent 28rem),#10242f}
+.nos h1,.nos h2{margin-top:0;color:#F4F8FA;font-size:clamp(1.8rem,3.4vw,2.6rem);letter-spacing:-.02em;margin-bottom:16px}
+.nos-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.95fr);gap:clamp(32px,6vw,72px);align-items:center}
+.nos-intro{max-width:520px;margin-bottom:22px;font-size:1.05rem;color:rgba(244,248,250,.78)}
+.nos-pista{margin-bottom:12px;font-size:.9rem;color:#5EE0A0;font-weight:600}
+
+/* Panel de texto */
+.nos-paneles{position:relative;min-height:210px;border-radius:0 16px 16px 0;border-left:4px solid #5EE0A0;background:rgba(255,255,255,.05)}
+.nos-panel{padding:22px 24px 28px}
+.nos-panel[hidden]{display:none}
+.nos-panel h3{margin-bottom:8px;color:#fff;font-size:1.3rem}
+.nos-panel p{max-width:46ch;margin-bottom:14px;color:rgba(244,248,250,.84)}
+.nos-panel a{color:#5EE0A0;font-weight:700;border-bottom:2px solid currentColor}
+.nos-panel a:hover{color:#fff}
+.nos-panel.cambia{animation:nosEntra .35s ease}
+@keyframes nosEntra{from{opacity:0;transform:translateX(10px)}to{opacity:1;transform:none}}
+.nos-bar{position:absolute;left:0;right:0;bottom:0;height:3px;overflow:hidden;background:rgba(255,255,255,.08)}
+.nos-bar i{display:block;height:100%;background:#5EE0A0;transform:scaleX(0);transform-origin:left}
+.nos-bar.corre i{animation:nosBar 7s linear forwards}
+@keyframes nosBar{to{transform:scaleX(1)}}
+
+/* Radar */
+.nos-radar{--a:0;position:relative;width:min(100%,460px);aspect-ratio:1;margin-inline:auto}
+.nos-disco{position:absolute;inset:0;border-radius:50%;border:1px solid rgba(94,224,160,.4);
+  background:
+    linear-gradient(rgba(94,224,160,.18),rgba(94,224,160,.18)) center/1px 100% no-repeat,
+    linear-gradient(rgba(94,224,160,.18),rgba(94,224,160,.18)) center/100% 1px no-repeat,
+    repeating-radial-gradient(circle closest-side at center,transparent 0 calc(16.66% - 1px),rgba(94,224,160,.22) calc(16.66% - 1px) 16.66%),
+    radial-gradient(circle,rgba(94,224,160,.09),rgba(16,36,47,0) 70%)}
+.nos-barrido{position:absolute;inset:0;border-radius:50%;
+  background:conic-gradient(from calc(var(--a)*1deg - 70deg),rgba(94,224,160,0) 0deg,rgba(94,224,160,.30) 69deg,rgba(94,224,160,.85) 70deg,rgba(94,224,160,0) 70.4deg)}
+.nos-centro{position:absolute;left:50%;top:50%;width:26%;aspect-ratio:1;transform:translate(-50%,-50%);display:grid;place-items:center;border-radius:50%;background:#fff;box-shadow:0 0 0 8px rgba(94,224,160,.15),0 0 40px rgba(94,224,160,.35)}
+.nos-centro img{width:70%;height:auto}
+
+/* Amenazas simuladas: naranja al acercarse el barrido, verde cuando las controla */
+.nos-blips{position:absolute;inset:0}
+.blip{position:absolute;width:12px;height:12px;margin:-6px 0 0 -6px;border-radius:50%;opacity:0;transition:opacity .4s,background .3s,transform .3s}
+.blip.amenaza{opacity:1;background:#FF7A59;animation:nosPing 1s infinite}
+.blip.ok{opacity:1;background:#5EE0A0;box-shadow:0 0 12px #5EE0A0;transform:scale(.8)}
+@keyframes nosPing{0%{box-shadow:0 0 0 0 rgba(255,122,89,.6)}70%,100%{box-shadow:0 0 0 12px rgba(255,122,89,0)}}
+
+/* Nodos (pestañas) */
+.nos-nodos{position:absolute;inset:0}
+.nodo{position:absolute;width:19%;max-width:84px;aspect-ratio:1;transform:translate(-50%,-50%);display:grid;place-items:center;padding:0;border-radius:50%;border:2px solid rgba(94,224,160,.5);background:#10242f;color:#F4F8FA;font:inherit;font-size:clamp(1.2rem,4vw,1.7rem);cursor:pointer;transition:transform .25s,background .25s,border-color .25s,box-shadow .25s,color .25s}
+.nodo .et{position:absolute;top:calc(100% + 6px);left:50%;transform:translateX(-50%);white-space:nowrap;font-size:.8rem;font-weight:700;color:rgba(244,248,250,.85)}
+.nodo:hover{border-color:#5EE0A0}
+.nodo[aria-selected=true]{transform:translate(-50%,-50%) scale(1.1);background:#5EE0A0;border-color:#5EE0A0;color:#10242f;box-shadow:0 0 0 8px rgba(94,224,160,.2),0 10px 26px rgba(0,0,0,.4)}
+.nodo:focus-visible{outline:3px solid #F4F8FA;outline-offset:3px}
+.n1{left:78.3%;top:21.7%}.n2{left:78.3%;top:78.3%}.n3{left:21.7%;top:78.3%}.n4{left:21.7%;top:21.7%}
+
+.nos-hud{margin-top:44px;text-align:center;font-size:.9rem;color:rgba(244,248,250,.8)}
+.nos-hud b{color:#5EE0A0;font-variant-numeric:tabular-nums}
+.nos-hud small{color:rgba(244,248,250,.55)}
+
+@media (max-width:800px){
+  .nos{padding:56px 0}
+  .nos-grid{grid-template-columns:1fr}
+  .nos-radar{width:min(100%,380px)}
+  .nodo .et{font-size:.72rem}
+}
+@media (prefers-reduced-motion:reduce){
+  .nos-barrido{display:none}
+  .nos-panel.cambia,.blip.amenaza{animation:none}
+  .nodo,.blip{transition:none}
+  .nos-bar{display:none}
+}

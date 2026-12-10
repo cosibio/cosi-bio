@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Conoce a COSIBIO: comercializadora de soluciones integrales en biotecnología industrial para el control responsable de plagas.">
+<meta name="theme-color" content="#0A2A4A">
+<title>Nosotros | COSIBIO</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/nosotros.css">
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="marca" href="index.html"><img src="img/logotipo-cosibio.png" alt="">COSIBIO</a>
+    <ul class="links">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="productos.html">Productos</a></li>
+      <li><a href="nosotros.html" aria-current="page">Nosotros</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+<section id="nosotros" class="nos" aria-labelledby="nos-titulo">
+  <div class="wrap nos-grid">
+
+    <div class="nos-texto">
+      <h1 id="nos-titulo">Quiénes somos</h1>
+      <p class="nos-intro">Desde 2010, en COSI-BIO nos especializamos en la comercialización de soluciones, 
+        para el control de plagas y salud ambiental, atendiendo las necesidades del mercado doméstico y profesional.</p>
+      <p class="nos-pista">Toca cada icono del radar, para saber más de nosotros.</p>
+
+      <div class="nos-paneles">
+        <article class="nos-panel" id="pn1" role="tabpanel" aria-labelledby="t1">
+          <h3>Misión:</h3>
+          <p>Comercializar soluciones innovadoras, eficaces y responsables.</p>
+        </article>
+        <article class="nos-panel" id="pn2" role="tabpanel" aria-labelledby="t2" hidden>
+          <h3>Visión</h3>
+          <p>Transformar el mercado del control de plagas.</p>
+        </article>
+        <article class="nos-panel" id="pn3" role="tabpanel" aria-labelledby="t3" hidden>
+          <h3>Nuestro Propósito</h3>
+          <p>Contribuir al bienestar de las personas y a la protección de sus espacios, 
+            acercando soluciones que integren innovación, eficacia y responsabilidad con el entorno.</p>
+        </article>
+        <article class="nos-panel" id="pn4" role="tabpanel" aria-labelledby="t4" hidden>
+          <h3>Nuestros Valores</h3>
+          <p>✅ Innovación.</p>
+          <p>✅ Calidad.</p>
+          <p>✅ Responsabilidad ambiental</p>
+          <p>✅ Confianza</p>
+          <p>✅ Compromiso social</p>
+          <p>✅ Mejora continua</p>
+        </article>
+        <div class="nos-bar" aria-hidden="true"><i></i></div>
+      </div>
+    </div>
+
+    <div class="nos-visual">
+      <div class="nos-radar" id="nosRadar">
+        <div class="nos-disco" aria-hidden="true"></div>
+        <div class="nos-barrido" aria-hidden="true"></div>
+        <div class="nos-blips" id="nosBlips" aria-hidden="true"></div>
+        <div class="nos-centro" aria-hidden="true"><img src="img/logotipo-cosibio.png" alt=""></div>
+
+        <div class="nos-nodos" role="tablist" aria-label="Nuestros pilares">
+          <button class="nodo n1" role="tab" id="t1" aria-controls="pn1" aria-selected="true"><span aria-hidden="true">🎯</span><span class="et">Misión</span></button>
+          <button class="nodo n2" role="tab" id="t2" aria-controls="pn2" aria-selected="false" tabindex="-1"><span aria-hidden="true">👁️</span><span class="et">Visión</span></button>
+          <button class="nodo n3" role="tab" id="t3" aria-controls="pn3" aria-selected="false" tabindex="-1"><span aria-hidden="true">🚩 </span><span class="et">Nuestra Propósito</span></button>
+          <button class="nodo n4" role="tab" id="t4" aria-controls="pn4" aria-selected="false" tabindex="-1"><span aria-hidden="true">🤝</span><span class="et">Nuestros Valores</span></button>
+        </div>
+      </div>
+      <p class="nos-hud" aria-hidden="true">Amenazas controladas: <b id="nosCuenta">0</b> <small>(simulación ilustrativa)</small></p>
+    </div>
+
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="anio"></span> COSIBIO. Todos los derechos reservados.</span>
+    <span>Aviso de privacidad · Términos y condiciones</span>
+  </div>
+</footer>
+<a class="wa" href="https://wa.me/525624309805" target="_blank" rel="noopener">WhatsApp</a>
+<script src="js/nosotros.js"></script>
+<script>document.getElementById("anio").textContent=new Date().getFullYear();</script>
+</body>
+</html>
